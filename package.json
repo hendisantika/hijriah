@@ -43,7 +43,7 @@
     "babel-jest": "^27.4.4",
     "fibers": "^5.0.3",
     "jest": "^27.4.4",
-    "sass": "^1.108.2",
+    "sass": "^1.109.0",
     "sass-loader": "10",
     "serialize-to-module": "^1.1.1",
     "vue-jest": "^3.0.4"
